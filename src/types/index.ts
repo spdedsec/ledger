@@ -28,4 +28,13 @@ export interface Budget {
   month: string;
 }
 
-export interface ThemeMode extends 'light' | 'dark' | 'system' {}
+export interface RecurringItem {
+  id?: number;
+  title: string;
+  amount: number;
+  category: string;
+  nextDue: string;
+  frequency: 'weekly' | 'monthly' | 'quarterly' | 'yearly';
+}
+
+export type ThemeMode = 'light' | 'dark' | 'system';
